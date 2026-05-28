@@ -11,8 +11,6 @@ I diagnose what organisations actually need, architect the right system, and bui
 
 **The Principle Studio** — my consulting practice. I design and ship systems end-to-end: enterprise architecture, full-stack product, multi-agent AI, and the brand around it. The blueprint *and* what's in it.
 
-**NGE — New Game Entertainment** — co-founder & COO of a Singapore-registered board-game studio. Our debut title *Synchro Horizon* funded in under six minutes on Kickstarter (1,575 backers, ~US$500K global).
-
 Trained as a systems engineer (MSc, Politecnico di Milano). I'm equally comfortable drawing the architecture and writing the code that runs it.
 
 ### Currently
